@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Báo giá bản dịch · VND &amp; Solana</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<main>
+  <header><h1>Báo giá bản dịch</h1><p>Chốt đơn giá theo từ bằng đồng Việt Nam. Gửi khách một báo giá song ngữ với số token tương ứng.</p></header>
+  <div class="layout">
+    <section aria-label="Tính nhuận dịch">
+      <label for="words">Số từ trong bản gốc</label><input id="words" inputmode="numeric" value="1250" maxlength="12">
+      <label for="unit">Đơn giá mỗi từ (VND)</label><input id="unit" inputmode="numeric" value="450" maxlength="12">
+      <label for="asset">Token khách dùng để trả trên Solana</label><select id="asset" disabled></select>
+      <button id="refresh" disabled>Lấy giá hiện tại</button>
+      <p id="status" role="status">Đang tải dữ liệu mẫu…</p>
+    </section>
+    <section class="result" aria-label="Bản báo giá">
+      <span>Nhuận dịch</span><output id="total">—</output>
+      <span>Quy đổi sang token</span><output id="amount">—</output>
+      <p id="source"></p><p class="credit">Dữ liệu giá từ <a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">CoinGecko</a></p><p id="feedback" role="status"></p>
+      <button class="secondary" id="copy" disabled>Sao chép báo giá Việt / Anh</button>
+    </section>
+  </div>
+  <details><summary>Kiểm tra nguồn và cách làm tròn</summary>
+    <p id="metadata"></p>
+    <p>Đơn giá nhân với số từ cho ra tổng VND. Công cụ chia tổng cho giá VND của một token rồi làm tròn lên đến đơn vị token nhỏ nhất. Giá dùng để chốt báo giá có thời hạn 5 phút kể từ lúc CoinGecko cập nhật.</p>
+    <a id="cg" target="_blank" rel="noreferrer">Xem giá CoinGecko</a> · <a id="explorer" target="_blank" rel="noreferrer">Kiểm tra token trên Solana Explorer</a>
+  </details>
+  <label hidden for="manual" id="manualLabel">Bản Việt / Anh để sao chép thủ công</label>
+  <textarea id="manual" hidden readonly rows="8"></textarea>
+</main><script type="module" src="app.mjs"></script>
+</html>

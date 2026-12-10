@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-10T05:23:48.012856+00:00",
+  "slot": 479680628,
+  "rpc": "https://api.mainnet-beta.solana.com",
+  "assets": [
+    {
+      "symbol": "JUP",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "decimals": 6,
+      "priceUrl": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&vs_currencies=vnd&include_last_updated_at=true",
+      "samplePrice": "5344.67",
+      "sampleTime": 1796880214
+    },
+    {
+      "symbol": "USDC",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "decimals": 6,
+      "priceUrl": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&vs_currencies=vnd&include_last_updated_at=true",
+      "samplePrice": "25984",
+      "sampleTime": 1796880214
+    }
+  ]
+}

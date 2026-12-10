@@ -1,0 +1,23 @@
+:root { color-scheme: light; font: 17px/1.55 "Atkinson Hyperlegible Next", system-ui, sans-serif; color: #23332b; background: #f6f2e8; }
+* { box-sizing: border-box; }
+main { max-width: 930px; margin: 7vh auto; padding: 0 22px 3rem; }
+header { max-width: 680px; margin-bottom: 2rem; }
+h1 { font: 500 clamp(2.5rem,8vw,4.6rem)/1.12 Georgia,serif; letter-spacing: -.035em; margin: 0; }
+.layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+section { background: #fffdf6; padding: clamp(20px,4vw,36px); border: 1px solid #c3c5af; border-radius: 16px; }
+label { display: block; font-weight: 650; margin-bottom: .35rem; }
+input,select,textarea { width: 100%; border: 1px solid #9ba48e; border-radius: 6px; background: #fff; color: #23332b; font: inherit; padding: .55rem .7rem; margin-bottom: 1rem; }
+button { background: #285a43; color: white; border: 0; border-radius: 8px; padding: .7rem 1rem; font: inherit; font-weight: 650; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+.result { background: #1e4034; color: #fffdf6; }
+.credit, .credit a { color: #e3eeac; font-size: .9rem; }
+output { display: block; font: 500 clamp(1.6rem,3.6vw,2.5rem)/1.2 Georgia,serif; margin: .25rem 0 1.5rem; overflow-wrap: anywhere; }
+button.secondary { color: #123325; background: #e3eeac; }
+details { margin: 1.3rem 0; padding: 1rem 0; border-top: 1px solid #b9bfab; }
+summary { cursor: pointer; font-weight: 650; }
+details p { overflow-wrap: anywhere; }
+#status,#source,#feedback { font-size: .92rem; }
+#status { margin-bottom: 0; }
+a { color: #1b583d; }
+[hidden] { display: none; }
+@media(max-width:650px) { main { margin-top: 2rem; } .layout { grid-template-columns: 1fr; } }
